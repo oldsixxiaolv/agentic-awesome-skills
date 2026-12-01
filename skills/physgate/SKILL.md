@@ -8,7 +8,7 @@ source: self
 source_type: self
 source_repo: oldsixxiaolv/PhysGate
 license: MIT
-license_source: "https://github.com/oldsixxiaolv/PhysGate/blob/3b9e3d393cd2a9b51e985ba2d9883fb60bfe9b3e/LICENSE"
+license_source: "https://github.com/oldsixxiaolv/PhysGate/blob/9068d449d8694e1e29888f04ef681042603e9cda/LICENSE"
 date_added: "2026-11-30"
 author: oldsixxiaolv
 tags: [science, physics, research, verification, worktrees, blind-review]
@@ -105,5 +105,5 @@ Expected result:
 
 ## Sources and Related Skills
 
-- **Canonical repository**: [oldsixxiaolv/PhysGate](https://github.com/oldsixxiaolv/PhysGate) (pinned commit `3b9e3d393cd2a9b51e985ba2d9883fb60bfe9b3e`, MIT License retained in [`./LICENSE`](./LICENSE)). Local adaptation: upstream `templates/` published here as `assets/` with internal relative links updated accordingly; template and reference contents are otherwise byte-identical.
+- **Canonical repository**: [oldsixxiaolv/PhysGate](https://github.com/oldsixxiaolv/PhysGate) (pinned commit `9068d449d8694e1e29888f04ef681042603e9cda`, MIT License retained in [`./LICENSE`](./LICENSE)). Local adaptation: upstream `templates/` published here as `assets/` with internal relative links updated accordingly; template and reference contents are otherwise byte-identical.
 - **Related skills in catalog**: Complements domain data/library skills such as `claude-scientific-skills`, `scientific-writing`, `weather-data-reproducibility`, and `using-git-worktrees` by adding human-gated Socratic alignment, private local evidence, fresh non-circular physics constraint contracts, OS-jailed cross-family adversarial bug hunting, and a mandatory human code-reading walkthrough.
